@@ -1,0 +1,84 @@
+Model: Linear Regression
+Mean RMSE: 5.0294
+Std Dev: 1.0540
+----------------------------------------
+Model: Decision Tree Regressor
+Mean RMSE: 4.1412
+Std Dev: 0.7419
+----------------------------------------
+Model: Random Forest Regressor
+Mean RMSE: 3.3705
+Std Dev: 0.7299
+----------------------------------------
+Model: Linear Regression
+Mean RMSE: 5.0294
+Std Dev: 1.0540
+----------------------------------------
+Model: Decision Tree Regressor
+Mean RMSE: 4.1725
+Std Dev: 0.6191
+----------------------------------------
+Model: Random Forest Regressor
+Mean RMSE: 3.2968
+Std Dev: 0.6635
+----------------------------------------
+Model: Linear Regression
+Mean RMSE: 5.0294
+Std Dev: 1.0540
+----------------------------------------
+Model: Decision Tree Regressor
+Mean RMSE: 4.2062
+Std Dev: 0.7633
+----------------------------------------
+Model: Random Forest Regressor
+Mean RMSE: 3.3247
+Std Dev: 0.7846
+----------------------------------------
+Model: Linear Regression
+Mean RMSE: 5.0294
+Std Dev: 1.0540
+----------------------------------------
+Model: Decision Tree Regressor
+Mean RMSE: 4.1819
+Std Dev: 0.6637
+----------------------------------------
+Model: Random Forest Regressor
+Mean RMSE: 3.3615
+Std Dev: 0.7570
+----------------------------------------
+Model: Linear Regression
+Mean RMSE: 5.0294
+Std Dev: 1.0540
+----------------------------------------
+Model: Decision Tree Regressor
+Mean RMSE: 4.5082
+Std Dev: 1.0964
+----------------------------------------
+Model: Random Forest Regressor
+Mean RMSE: 3.3248
+Std Dev: 0.7413
+----------------------------------------
+Model: Linear Regression
+Mean RMSE: 5.0294
+Std Dev: 1.0540
+----------------------------------------
+Model: Decision Tree Regressor
+Mean RMSE: 4.2736
+Std Dev: 0.7975
+----------------------------------------
+Model: Random Forest Regressor
+Mean RMSE: 3.4020
+Std Dev: 0.7347
+----------------------------------------
+Model: Linear Regression
+Mean RMSE: 5.0294
+Std Dev: 1.0540
+----------------------------------------
+Model: Decision Tree Regressor
+Mean RMSE: 4.2736
+Std Dev: 0.7975
+----------------------------------------
+Model: Random Forest Regressor
+Mean RMSE: 3.4020
+Std Dev: 0.7347
+----------------------------------------
